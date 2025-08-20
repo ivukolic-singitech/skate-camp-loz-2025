@@ -1,0 +1,22 @@
+{
+  "name": "Skate Camp LOZ 2025",
+  "short_name": "SkateCamp",
+  "description": "Skate Camp LOZ 2025 \u2022 Lausanne, Switzerland \u2022 Aug 12\u201317, 2025",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
